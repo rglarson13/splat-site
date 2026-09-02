@@ -3,145 +3,62 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy — Splat Splat! with my Cat-Gat!</title>
-<style>
-  :root {
-    --ink: #1b1e24;
-    --muted: #565d6b;
-    --line: #e4e2dd;
-    --paper: #fbfaf7;
-    --accent: #b6296a;
-  }
-  * { box-sizing: border-box; }
-  html, body {
-    margin: 0;
-    background: var(--paper);
-    color: var(--ink);
-    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  }
-  main {
-    max-width: 680px;
-    margin: 0 auto;
-    padding: 56px 24px 96px;
-  }
-  header {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    margin-bottom: 8px;
-  }
-  header img {
-    width: 44px;
-    height: 44px;
-    border-radius: 10px;
-    flex: none;
-  }
-  h1 {
-    font-size: 1.5rem;
-    line-height: 1.25;
-    margin: 0;
-  }
-  .updated {
-    color: var(--muted);
-    font-size: 0.92rem;
-    margin: 4px 0 40px;
-  }
-  .summary {
-    border-left: 3px solid var(--accent);
-    padding: 4px 0 4px 18px;
-    margin: 0 0 40px;
-    font-size: 1.08rem;
-  }
-  .summary p { margin: 0.6em 0; }
-  h2 {
-    font-size: 1.05rem;
-    margin: 2.4em 0 0.7em;
-    padding-top: 0.6em;
-    border-top: 1px solid var(--line);
-  }
-  h2:first-of-type { border-top: none; }
-  p, li { color: #2c313a; }
-  ul { padding-left: 1.3em; margin: 0.6em 0; }
-  li { margin: 0.35em 0; }
-  code {
-    background: #efece5;
-    padding: 0.1em 0.4em;
-    border-radius: 4px;
-    font-size: 0.9em;
-  }
-  a { color: var(--accent); }
-  footer {
-    margin-top: 56px;
-    padding-top: 20px;
-    border-top: 1px solid var(--line);
-    color: var(--muted);
-    font-size: 0.9rem;
-  }
-</style>
+<title>Splat Splat! with my Cat-Gat!</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
+
+<header class="site-header">
+  <div class="site-header-inner">
+    <img src="assets/icon.png" alt="">
+    <a class="site-title" href="index.html">Splat Splat! with my Cat-Gat!</a>
+    <nav class="site-nav">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="about.html">About the dev</a>
+      <a href="privacy-policy.html">Privacy policy</a>
+    </nav>
+  </div>
+</header>
+
 <main>
 
-  <header>
-    <img src="assets/icon.png" alt="">
-    <h1>Privacy Policy</h1>
-  </header>
-  <p class="updated">Splat Splat! with my Cat-Gat! &nbsp;•&nbsp; Last updated September&nbsp;2, 2026</p>
-
-  <div class="summary">
-    <p><strong>The short version: this app does not collect, store, or share any personal data, from anyone, ever.</strong></p>
-    <p>It has no account, no internet access, no ads, and no analytics. The one thing it remembers — your
-    volume settings — never leaves your device.</p>
+  <div class="hero">
+    <img src="assets/hero.jpg" alt="Splat Splat! with my Cat-Gat! — Pete the cat, armed, in a 90s mall">
   </div>
 
-  <h2>What the app is</h2>
-  <p>
-    Splat Splat! with my Cat-Gat! is a single-player arcade game. You play entirely offline; there is
-    nothing to sign in to and nothing to connect to.
+  <p class="tagline">
+    A 90s mall. A cat named Pete. A very personal grudge against the mallwalkers who won't
+    get out of his way. Splat Splat! with my Cat-Gat! is an arcade shooter about exactly that.
   </p>
 
-  <h2>Data we collect</h2>
-  <p>None. The app does not collect your name, email, location, contacts, photos, device identifiers,
-  advertising ID, or any other personal information. It never asks for any, and it has no way to send
-  anything off your device even if it wanted to.</p>
-  <p>This isn't just a policy — it's enforced by the app itself. The Android release build does not
-  request the <code>INTERNET</code> permission at all, so it is technically incapable of making a
-  network request. You can confirm this yourself in the app's permissions on its Play Store listing.</p>
+  <!--
+    TODO(bob): swap this once the Play listing is live — href="#" with
+    aria-disabled keeps it from being a dead link in the meantime.
+    Live version: <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.bob.sswmcg">Get it on Google Play</a>
+  -->
+  <a class="store-badge" href="#" aria-disabled="true">Coming soon to Google Play</a>
 
-  <h2>What's stored on your device</h2>
-  <p>The app remembers a small set of preferences — your music and sound-effect volume, and whether
-  each is muted — using your browser engine's standard local storage. This:</p>
-  <ul>
-    <li>stays on your device and is never transmitted anywhere;</li>
-    <li>is not linked to you, your name, or any account, because there is no account;</li>
-    <li>is cleared if you clear the app's storage or uninstall it.</li>
-  </ul>
+  <div class="pitch">
+    <div class="pitch-item"><span class="mark">—</span> Aimed poop shots, headshots included, for the mallwalkers who deserve precision.</div>
+    <div class="pitch-item"><span class="mark">—</span> A flamethrower — Flaming Diarrhea — for the fast, clustered mall-rat packs that don't.</div>
+    <div class="pitch-item"><span class="mark">—</span> A giant, buff janitor boss with a mop and a grudge of his own.</div>
+  </div>
 
-  <h2>Third parties</h2>
-  <p>There are none. The app includes no advertising network, no analytics service, no crash-reporting
-  tool, and no third-party SDK of any kind that collects data. Nothing is shared with anyone, because
-  nothing is collected in the first place.</p>
-
-  <h2>Children's privacy</h2>
-  <p>The app does not collect personal information from any user, including children. Because nothing
-  is collected, there is nothing to disclose, share, or delete on anyone's behalf.</p>
-
-  <h2>Permissions</h2>
-  <p>The Android app requests no permissions related to your personal data, location, camera,
-  microphone, contacts, or storage. It requests no network access.</p>
-
-  <h2>Changes to this policy</h2>
-  <p>If this ever changes — for example, if a future version adds an online feature — this page will be
-  updated first, and the "last updated" date above will change accordingly. Continuing to use the app
-  after an update means you accept the revised policy.</p>
-
-  <footer>
-    <p>
-      Splat Splat! with my Cat-Gat! is developed by Bob Larson.<br>
-      Questions about this policy: <a href="mailto:bobtheappdev@gmail.com">bobtheappdev@gmail.com</a>
-    </p>
-  </footer>
+  <div class="shots">
+    <img src="assets/shot-03-flamethrower.jpg" alt="The flamethrower ammo in use against a crowd of mall rats">
+    <img src="assets/shot-05-boss.jpg" alt="The janitor boss fight">
+  </div>
 
 </main>
+
+<footer class="site-footer">
+  <p>Splat Splat! with my Cat-Gat! is developed by Bob Larson.</p>
+  <nav>
+    <a href="about.html">About the dev</a>
+    <a href="privacy-policy.html">Privacy policy</a>
+  </nav>
+</footer>
+
 </body>
 </html>
