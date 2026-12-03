@@ -8,6 +8,7 @@ public repo to publish for free.
 - `about.html` — about the developer
 - `privacy-policy.html` — required by the Play Store listing
 - `styles.css` — shared across all three
+- `pete.js` — the footer π: click it and Pete pops out and says "Chonky!" (`assets/pete-popout.png`, `assets/chonky.m4a`, both from the game)
 
 Served via GitHub Pages from this repo's root on `main`.
 
