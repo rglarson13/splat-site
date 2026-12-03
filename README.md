@@ -5,7 +5,7 @@ kept in its own repo since the game's source (SSwMCG) is private, and GitHub Pag
 public repo to publish for free.
 
 - `index.html` — home page (the ten-cabinet arcade; screenshots in `assets/` are 960px JPEGs of the game's `mobile/store/screenshots`)
-- `about.html` — about the developer (bio section is a placeholder — see the TODO comment in the file)
+- `about.html` — about the developer
 - `privacy-policy.html` — required by the Play Store listing
 - `styles.css` — shared across all three
 

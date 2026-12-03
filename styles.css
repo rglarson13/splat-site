@@ -207,6 +207,15 @@ code {
 
 /* ---- About page ---------------------------------------------------- */
 
+.portrait {
+  width: 240px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  margin: 0 0 28px;
+}
+
 .bio-placeholder {
   border: 1px dashed #c9b8c1;
   background: #fbf3f7;
